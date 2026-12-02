@@ -1,5 +1,2 @@
 User-agent: *
-Allow: /
-Disallow: /fonte/
-
-Sitemap: https://loterias24horas.com.br/sitemap.xml
+Disallow:
