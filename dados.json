@@ -28,17 +28,6 @@
       "app": "R$ 17,09"
     },
     {
-      "id": "milionaria-412",
-      "lot": "milionaria",
-      "concurso": 412,
-      "quando": "2026-12-02T21:00:00-03:00",
-      "premio": "R$ 120 milhões",
-      "formato": "1 jogo de 7 dezenas + 3 trevos",
-      "cotas": 5,
-      "restam": 2,
-      "valor": "R$ 34,05"
-    },
-    {
       "id": "mega-3094-c",
       "lot": "mega",
       "concurso": 3094,
@@ -46,7 +35,7 @@
       "premio": "R$ 96 milhões",
       "formato": "1 jogo de 8 dezenas",
       "cotas": 10,
-      "restam": 10,
+      "restam": 9,
       "valor": "R$ 22,68"
     },
     {
