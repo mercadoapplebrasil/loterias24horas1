@@ -4,6 +4,30 @@
   "linkCaixa": "https://www.loteriasonline.caixa.gov.br/silce-web/#/bolao-caixa/001926",
   "boloes": [
     {
+      "id": "mega-3094-a",
+      "lot": "mega",
+      "concurso": 3094,
+      "quando": "2026-12-03T21:00:00-03:00",
+      "premio": "R$ 96 milhões",
+      "formato": "2 jogos de 8 dezenas",
+      "cotas": 12,
+      "restam": 12,
+      "valor": "R$ 37,80",
+      "app": "R$ 37,91"
+    },
+    {
+      "id": "mega-3094-b",
+      "lot": "mega",
+      "concurso": 3094,
+      "quando": "2026-12-03T21:00:00-03:00",
+      "premio": "R$ 96 milhões",
+      "formato": "3 jogos de 7 dezenas",
+      "cotas": 10,
+      "restam": 10,
+      "valor": "R$ 17,00",
+      "app": "R$ 17,09"
+    },
+    {
       "id": "milionaria-412",
       "lot": "milionaria",
       "concurso": 412,
