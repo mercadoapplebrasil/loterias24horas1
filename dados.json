@@ -4,18 +4,6 @@
   "linkCaixa": "https://www.loteriasonline.caixa.gov.br/silce-web/#/bolao-caixa/001926",
   "boloes": [
     {
-      "id": "loteca-1286",
-      "lot": "loteca",
-      "concurso": 1286,
-      "quando": "2026-12-02T14:15:00-03:00",
-      "premio": "R$ 2,5 milhões",
-      "formato": "7 duplos + 7 secos",
-      "cotas": 12,
-      "restam": 6,
-      "valor": "R$ 28,80",
-      "app": "R$ 28,83"
-    },
-    {
       "id": "milionaria-412",
       "lot": "milionaria",
       "concurso": 412,
